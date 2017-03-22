@@ -12,9 +12,9 @@ the world and chickens are about to endanger. With a surprised face, the guy dec
 ***
 
 # 2. Member Information
-* 김기훈()
+* 김기훈(rlarlgns963@naver.com)
 * 박동민(gookldm@gmail.com)
-* 박재성()
+* 박재성(tmakdlfwotjd@naver.com)
 
 ***
 
@@ -35,7 +35,7 @@ the world and chickens are about to endanger. With a surprised face, the guy dec
 
 # 5. Contents
 * 2 maps -> farm & battle stage
-> Farm : Raise the chicken, get eggs, and upgrade some skills with money
+> Farm : Raise the chicken, get eggs, and upgrade some skills with money<br>
 > Battle stage : Fight with AI virus by enlisting chickens with various kinds of specialty
 * Many buttons -> Buying the chicken, 
 
