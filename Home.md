@@ -3,7 +3,7 @@
 ***
 
 # 1. Title
-Save my chicken -> A game to save our friend, chicken! We can protect it!
+Save my chicken -> A game to save our friend, chickens! We can protect'em!
 
 * Synopsis<br>
 _One guy who enjoys eating chicken was watching TV. Suddenly, a news came out and said that AI virus is spreading all over
