@@ -44,6 +44,7 @@ the world and chickens are about to endanger. With a surprised face, the guy dec
 # 6. Key features(advantages)
 * People can enjoy the game
 * People may feel cautious about AI issue by playing this game
+* People can get rid of stress
 
 ***
 
