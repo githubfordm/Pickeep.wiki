@@ -1,13 +1,13 @@
-**Welcome to the Save-My-Chicken wiki!**
+**Welcome to the Project-Portfolio wiki!**
+
+
 
 ***
 
 # 1. Title
-Save my chicken -> A game to save our friend, chickens! We can protect'em!
+Portfolio app(the final title will be determined)
 
-* Synopsis<br>
-_One guy who enjoys eating chicken was watching TV. Suddenly, a news came out and said that AI virus is spreading all over
-the world and chickens are about to endanger. With a surprised face, the guy decided to save the chicken. Help the guy to save the wor.. I mean, chicken!_
+_It's the app that categorizes your documents, musics, pictures, etc. with a striking GUI._
 
 ***
 
@@ -18,63 +18,75 @@ the world and chickens are about to endanger. With a surprised face, the guy dec
 
 ***
 
-# 3. Brief description
-* Casual + strategy + simulation game
-* Save chicken, earn money & eggs, and fight with AI monsters!
-* Only general chickens can lay eggs
-* Chickens with various kinds of ability can fight with AI virus to save general chicken! 
-* Use money to enhance some skills & eggs to summon the various kinds of special chickens
+# 3. Motivation
+
+> Just like us, students tend to watch their documents with their laptop, tablet, or smartphone. Speaking of smartphone(also tablet), there are some difficulties to find it. The documents spread everywhere in the storage,
+and we always have to find them hardly. So to reduce our precious time and for our convenience, we want to make the app
+which can categorize the documents into the certain folder, which is easy to find, and we can see them as image of book(GUI). So we come up with this idea.
 
 ***
 
-# 4. Target
-* Any people in every age who enjoys the game
-* People who are dying to eat chicken
+# 4. Brief description
+* It's file organization app with visible GUI.
+* It can categorize anything - documents, video, musics, photo, etc.
+* By reading format of file(such as .pdf, .ppt), the app can bring the whole documents in the storage.
+* It doesn't need to file documents all the time - it automatically sorts them
+* User can collect their documents, just like collecting books in their shelf.
 
 ***
 
-# 5. Contents
-* 2 modes -> farm & battle stage
-> Farm : Raise the chicken, get eggs, and upgrade some skills & chicken capacity with money<br>
-> Battle stage : Fight with AI monsters by summoning chickens with various kinds of specialty
-* Achievement system -> user can get a reward when they did the quest
-* Never-ending game -> user can restart the game when the game is over(the whole chickens died!)
+# 5. Target
+* Students(especially University students)
+* Workers(mostly related to documents job)
+* People who want to categorize their things, and keep their memories in their own albums.
 
 ***
 
-# 6. Key features(advantages)
-* People can enjoy the game
-* People may feel cautious about AI issue by playing this game
-* People can get rid of stress
-* People can feel a sense of accomplishment
+# 6. Contents
+* GUI of shelf -> to see the file easily
+* Categorization feature -> The app categorizes the whole things such as documents, musics, pictures, etc.
+* Select & Make file -> Users can select the documents in the list, and put them in the file they made.
+* First-look feature -> User can see the brief contents in the file if they touch the book<br>
+  (just like forced-touch in iPhone, but we'll discuss it later)
 
 ***
 
-# 7. Required technology
-* GUI -> thinker cad
+# 7. Key features(advantages)
+* People can categorize their documents, musics, pictures, etc.
+* The app automatically makes file, and put the documents which user selected in the file.
+* People can also copy & paste their file in the computer, or their new smartphone. 
+* People can feel satisfaction when they see their shelf is filled with many books(which is GUI for file)
+* (For University student) It can also use as portfolio for seeking the job.
+  
+
+***
+
+# 8. Required technology
+* GUI 
+* App permission(to access the user's storage)
 * Coding -> android studio & java(OOP)
 * Project manage -> trello
 
 ***
 
-# 8. Roles of each member
-* 김기훈 -> coding(divided activity), presentation(proposal), design
+# 9. Roles of each member
+* 김기훈 -> coding(divided activity), presentation(proposal), report, design
 * 박동민 -> coding(divided activity), presentation(mid-term), wikipage, design
-* 박재성 -> coding(divided activity), presentation(final), design
+* 박재성 -> coding(divided activity), presentation(final), ppt, design
 
 ***
 
-# 9. General plan
+# 10. General plan
 * Meeting(weekdays - when finishing the class & once in the weekend)
 * Doing scrum(tell what we did yesterday - 1 minute for everything & 2 minutes for doing task)
-* Doing tasks using trello(inform what to do, what we have done, and what we have to do) 
+* Doing tasks using Trello(inform what to do, what we have done, and what we have to do) 
 
 ***
 
-# 10. Timeline
+# 11. Timeline
 * Week 3 -> App decision, proposal
 * Week 4 -> Proposal meeting with prof. Lee
-* Week 5 -> Final proposal presentation
+* Week 5 -> Final app decision & Final proposal presentation
 * Week 6 -> Paper prototype or mockup
 * Week 7 -> Incremental development
 * Week 8 -> Incremental delivery
@@ -88,7 +100,10 @@ the world and chickens are about to endanger. With a surprised face, the guy dec
 
 ***
 
-# 11. Process Log
+# 12. Process Log
 * 3/17 -> First meeting
 * 3/20 -> Decided which app to make
 * 3/22 -> Final decision about app, made wikipage & presentation for proposal 
+* 3/26 -> The plan for app changed(game -> utility).
+* 3/27 -> Meeting with prof. Lee and was approved the changed app
+* 3/28 -> Edited wikipage(to portfolio app)
