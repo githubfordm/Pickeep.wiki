@@ -8,7 +8,7 @@
 Pickeep(Pick + Keep)<br>
 "Pick your documents, and keep'em for good!"
 
-_It's the app that categorizes your documents, musics, pictures, etc. with a striking GUI._
+_It's the app that categorizes your documents with a striking GUI._
 
 ***
 
@@ -29,7 +29,7 @@ which can categorize the documents into the certain folder, which is easy to fin
 
 # 4. Brief description
 * It's file organization app with visible GUI.
-* It can categorize anything - documents, video, musics, photo, etc.
+* It can categorize documents.
 * By reading format of file(such as .pdf, .ppt), the app can bring the whole documents in the storage.
 * It doesn't need to file documents all the time - it automatically sorts them
 * User can collect their documents, just like collecting books in their shelf.
@@ -45,7 +45,7 @@ which can categorize the documents into the certain folder, which is easy to fin
 
 # 6. Contents
 * GUI of shelf -> to see the file easily
-* Categorization feature -> The app categorizes the whole things such as documents, musics, pictures, etc.
+* Categorization feature -> The app can categorize the whole documents.
 * Select & Make file -> Users can select the documents in the list, and put them in the file they made.
 * First-look feature -> Users can see the brief contents in the file if they touch the book
 * Widget -> Users can access directly into file if they put widget in their home screen.<br>
@@ -53,7 +53,7 @@ which can categorize the documents into the certain folder, which is easy to fin
 ***
 
 # 7. Key features(advantages)
-* People can categorize their documents, musics, pictures, etc.
+* People can categorize their documents.
 * The app automatically makes file, and put the documents which user selected in the file.
 * People can also copy & paste their file in the computer, or their new smartphone. 
 * People can feel satisfaction when they see their shelf is filled with many books(which is GUI for file)
