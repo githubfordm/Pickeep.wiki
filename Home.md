@@ -5,7 +5,8 @@
 ***
 
 # 1. Title
-Portfolio app(the final title will be determined)
+Pickeep(Pick + Keep)
+"Pick your documents, and keep'em for good!"
 
 _It's the app that categorizes your documents, musics, pictures, etc. with a striking GUI._
 
