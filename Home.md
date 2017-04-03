@@ -1,11 +1,11 @@
-**Welcome to the Project-Portfolio wiki!**
+**Welcome to the Pickeep wiki!**
 
 
 
 ***
 
 # 1. Title
-Pickeep(Pick + Keep)
+Pickeep(Pick + Keep)<br>
 "Pick your documents, and keep'em for good!"
 
 _It's the app that categorizes your documents, musics, pictures, etc. with a striking GUI._
@@ -47,9 +47,9 @@ which can categorize the documents into the certain folder, which is easy to fin
 * GUI of shelf -> to see the file easily
 * Categorization feature -> The app categorizes the whole things such as documents, musics, pictures, etc.
 * Select & Make file -> Users can select the documents in the list, and put them in the file they made.
-* First-look feature -> User can see the brief contents in the file if they touch the book<br>
-  (just like forced-touch in iPhone, but we'll discuss it later)
-
+* First-look feature -> Users can see the brief contents in the file if they touch the book
+* Widget -> Users can access directly into file if they put widget in their home screen.<br>
+            They also can see overall list of books if they put shelf widget in their home screen.
 ***
 
 # 7. Key features(advantages)
@@ -64,7 +64,6 @@ which can categorize the documents into the certain folder, which is easy to fin
 
 # 8. Required technology
 * GUI 
-* App permission(to access the user's storage)
 * Coding -> android studio & java(OOP)
 * Project manage -> trello
 
@@ -108,3 +107,4 @@ which can categorize the documents into the certain folder, which is easy to fin
 * 3/26 -> The plan for app changed(game -> utility).
 * 3/27 -> Meeting with prof. Lee and was approved the changed app
 * 3/28 -> Edited wikipage(to portfolio app)
+* 4/3 -> Final title of app determined(Pickeep)
