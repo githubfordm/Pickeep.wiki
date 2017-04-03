@@ -23,7 +23,7 @@ _It's the app that categorizes your documents with a striking GUI._
 
 > Just like us, students tend to watch their documents with their laptop, tablet, or smartphone. Speaking of smartphone(also tablet), there are some difficulties to find it. The documents spread everywhere in the storage,
 and we always have to find them hardly. So to reduce our precious time and for our convenience, we want to make the app
-which can categorize the documents into the certain folder, which is easy to find, and we can see them as image of book(GUI). So we come up with this idea.
+which can categorize the documents into the certain folder, which is easy to find, and we can see them as image of book(GUI). So we came up with this idea.
 
 ***
 
@@ -32,32 +32,33 @@ which can categorize the documents into the certain folder, which is easy to fin
 * It can categorize documents.
 * By reading format of file(such as .pdf, .ppt), the app can bring the whole documents in the storage.
 * It doesn't need to file documents all the time - it automatically sorts them
-* User can collect their documents, just like collecting books in their shelf.
+* Users can collect their documents, just like collecting books in their shelf.
 
 ***
 
 # 5. Target
 * Students(especially University students)
 * Workers(mostly related to documents job)
-* People who want to categorize their things, and keep their memories in their own albums.
+* People who want to categorize their documents, and keep them in their own books.
 
 ***
 
 # 6. Contents
-* GUI of shelf -> to see the file easily
+* GUI of shelf -> to see the file easily.
 * Categorization feature -> The app can categorize the whole documents.
 * Select & Make file -> Users can select the documents in the list, and put them in the file they made.
-* First-look feature -> Users can see the brief contents in the file if they touch the book
-* Widget -> Users can access directly into file if they put widget in their home screen.<br>
-            They also can see overall list of books if they put shelf widget in their home screen.
+* Preview feature -> Users can see the brief contents in the file if they touch the book(first page or second page).
+* Widget -> Users can access directly into file in their home screen.
+
 ***
 
 # 7. Key features(advantages)
 * People can categorize their documents.
-* The app automatically makes file, and put the documents which user selected in the file.
+* The app automatically makes file in internal storage, and put the documents which user selected in the file.
 * People can also copy & paste their file in the computer, or their new smartphone. 
 * People can feel satisfaction when they see their shelf is filled with many books(which is GUI for file)
-* (For University student) It can also use as portfolio for seeking the job.
+* (For University student) It can also be used as portfolio for seeking the job.
+* People can use this app easily as GUI and features of application is simple
   
 
 ***
@@ -79,7 +80,8 @@ which can categorize the documents into the certain folder, which is easy to fin
 # 10. General plan
 * Meeting(weekdays - when finishing the class & once in the weekend)
 * Doing scrum(tell what we did yesterday - 1 minute for everything & 2 minutes for doing task)
-* Doing tasks using Trello(inform what to do, what we have done, and what we have to do) 
+* Doing tasks using Trello(inform what to do, what we have done, and what we have to do)
+* Eidtting the task using 
 
 ***
 
@@ -106,5 +108,5 @@ which can categorize the documents into the certain folder, which is easy to fin
 * 3/22 -> Final decision about app, made wikipage & presentation for proposal 
 * 3/26 -> The plan for app changed(game -> utility).
 * 3/27 -> Meeting with prof. Lee and was approved the changed app
-* 3/28 -> Edited wikipage(to portfolio app)
+* 3/28 -> Edited overall wikipage(to portfolio app)
 * 4/3 -> Final title of app determined(Pickeep)
