@@ -74,9 +74,9 @@ which can categorize the documents into the certain folder, which is easy to fin
 ***
 
 # 9. Required technology
-* GUI 
+* GUI -> Tinkercad, Photoshop, Illustrator
 * Coding -> android studio & java(OOP)
-* Project manage -> trello
+* Project manage -> Trello
 * Mock-up -> Ovenapp
 
 ***
