@@ -44,10 +44,9 @@ which can categorize the documents into the certain folder, which is easy to fin
 ***
 
 # 6. Contents
-* GUI of shelf -> to see the file easily.
-* Categorization feature -> The app can categorize the whole documents.
+* GUI of shelf -> Users can see a book-shape of files at a glance.
+* Categorization feature -> The app can categorize the whole documents in the book sorted by names, formats, times, etc.
 * Select & Make file -> Users can select the documents in the list, and put them in the file they made.
-* Preview feature -> Users can see the brief contents in the file if they touch the book(first page or second page).
 * Widget -> Users can access directly into file in their home screen.
 
 ***
@@ -59,33 +58,45 @@ which can categorize the documents into the certain folder, which is easy to fin
 * People can feel satisfaction when they see their shelf is filled with many books(which is GUI for file)
 * (For University student) It can also be used as portfolio for seeking the job.
 * People can use this app easily as GUI and features of application is simple
+* People can decorate the shelf in the way they want
   
+***
+
+# 8. Limitation & possible solution
+* Only documents -> We decided to focus only on documents since other contents(audio, video, etc)<br>
+                    are already being sorted well in the basic apps
+* App permission -> Our app has to manipulate user's internal storage, so to secure it,<br>
+                    we have to make sure that our app does not interfere with others.
+* Preview-mode -> We thought that preview-mode can be useful, so we gonna figure it out<br>
+                  if we could get the 'viewer application' by using intent.<br>
+                  If we couldn't then we will put the memo feature and use it to know what the document is
 
 ***
 
-# 8. Required technology
+# 9. Required technology
 * GUI 
 * Coding -> android studio & java(OOP)
 * Project manage -> trello
+* Mock-up -> Ovenapp
 
 ***
 
-# 9. Roles of each member
+# 10. Roles of each member
 * 김기훈 -> coding(divided activity), presentation(proposal), report, design
 * 박동민 -> coding(divided activity), presentation(mid-term), wikipage, design
 * 박재성 -> coding(divided activity), presentation(final), ppt, design
 
 ***
 
-# 10. General plan
+# 11. General plan
 * Meeting(weekdays - when finishing the class & once in the weekend)
 * Doing scrum(tell what we did yesterday - 1 minute for everything & 2 minutes for doing task)
 * Doing tasks using Trello(inform what to do, what we have done, and what we have to do)
-* Eidtting the task using 
+* Editing and checking the task using Skype
 
 ***
 
-# 11. Timeline
+# 12. Timeline
 * Week 3 -> App decision, proposal
 * Week 4 -> Proposal meeting with prof. Lee
 * Week 5 -> Final app decision & Final proposal presentation
@@ -102,11 +113,13 @@ which can categorize the documents into the certain folder, which is easy to fin
 
 ***
 
-# 12. Process Log
+# 13. Process Log
 * 3/17 -> First meeting
 * 3/20 -> Decided which app to make
 * 3/22 -> Final decision about app, made wikipage & presentation for proposal 
 * 3/26 -> The plan for app changed(game -> utility).
 * 3/27 -> Meeting with prof. Lee and was approved the changed app
 * 3/28 -> Edited overall wikipage(to portfolio app)
-* 4/3 -> Final title of app determined(Pickeep)
+* 4/3 -> Final title of app determined(PicKeep)
+* 4/3 ~ 4 -> Made final proposal report
+* 4/5 -> Made final proposal presentation
