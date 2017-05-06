@@ -123,3 +123,7 @@ which can categorize the documents into the certain folder, which is easy to fin
 * 4/3 -> Final title of app determined(PicKeep)
 * 4/3 ~ 4 -> Made final proposal report
 * 4/5 -> Made final proposal presentation
+* 4/10 ~ 4/14 -> Overall upcoming planning
+* 4/17 ~ 5/2 -> Mid-term
+* 5/5 -> Planning for next mid-term presentation
+* 5/6 -> Made design for shelf, searched for open-source(https://github.com/DroidNinja/Android-FilePicker)
