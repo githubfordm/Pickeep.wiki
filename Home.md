@@ -76,15 +76,15 @@ which can categorize the documents into the certain folder, which is easy to fin
 # 9. Required technology
 * GUI -> Tinkercad, Photoshop, Illustrator
 * Coding -> android studio & java(OOP)
-* Project manage -> Trello
+* Project manage -> Trello(https://trello.com/b/uYVS6RKA/pickkeep)
 * Mock-up -> Ovenapp
 
 ***
 
 # 10. Roles of each member
-* 김기훈 -> coding(divided activity), presentation(proposal), report, design
-* 박동민 -> coding(divided activity), presentation(mid-term), wikipage, design
-* 박재성 -> coding(divided activity), presentation(final), ppt, design
+* 김기훈 -> coding(divided activity), presentation(proposal), report, design, making file lists
+* 박동민 -> coding(divided activity), presentation(mid-term), wikipage, design, making main screen
+* 박재성 -> coding(divided activity), presentation(final), ppt, design, making folder
 
 ***
 
@@ -107,7 +107,9 @@ which can categorize the documents into the certain folder, which is easy to fin
 * Week 10 -> Incremental delivery
 * Week 11 -> Prepare mid-term presentation
 * Week 12 -> Mid-term presentation
-* Week 13 ~ 15 -> TBD
+* Week 13 -> Add function & merge code
+* Week 14 -> Debugging
+* Week 15 -> Final debugging, register to app store, and prepare final presentation
 
 > The plan can be changed, and log will be updated soon as the week pasts 
 
@@ -127,3 +129,6 @@ which can categorize the documents into the certain folder, which is easy to fin
 * 4/17 ~ 5/2 -> Mid-term
 * 5/5 -> Planning for next mid-term presentation
 * 5/6 -> Made design for shelf, searched for open-source(https://github.com/DroidNinja/Android-FilePicker)
+* 5/10 -> Made file lists via open-source
+* 5/13 -> Made main screen, pop-up, and creates file(in storage)
+* 5/16 ~ 17 -> Prepare for mid-term presentation
