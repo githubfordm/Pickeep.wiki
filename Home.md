@@ -135,7 +135,7 @@ which can categorize the documents into the certain folder, which is easy to fin
 * 5/18 -> Mid-term presentation & feedback
 * 5/19 -> Meeting for final presentation(upcoming plan)
 * 5/20 -> Search open-source for bringing image & check the error for file list
-* 5/26 -> Meeting for upcoming plan
+* 5/26 -> Made feature for selecting book shelf image
 * 5/28 -> Solved the error from file list
 * 5/30 -> Change the feature of popup window(select book -> select photo) & finished add feature for file list
 * 6/2 -> Error detected(can't bring bitmap file from album & delete feature for file list-can't delete)
