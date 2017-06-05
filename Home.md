@@ -107,9 +107,9 @@ which can categorize the documents into the certain folder, which is easy to fin
 * Week 10 -> Incremental delivery
 * Week 11 -> Prepare mid-term presentation
 * Week 12 -> Mid-term presentation
-* Week 13 -> Add function & merge code
-* Week 14 -> Debugging
-* Week 15 -> Final debugging, register to app store, and prepare final presentation
+* Week 13 -> Add function
+* Week 14 -> Debugging(Solving error)
+* Week 15 -> Final debugging, merge code, register to app store, and prepare final presentation
 
 > The plan can be changed, and log will be updated soon as the week pasts 
 
