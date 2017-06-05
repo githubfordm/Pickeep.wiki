@@ -128,7 +128,7 @@ which can categorize the documents into the certain folder, which is easy to fin
 * 4/10 ~ 4/14 -> Overall upcoming planning
 * 4/17 ~ 5/2 -> Mid-term
 * 5/5 -> Planning for next mid-term presentation
-* 5/6 -> Made design for shelf, searched for open-source(https://github.com/DroidNinja/Android-FilePicker)
+* 5/6 -> Made design for shelf, searched for open-source
 * 5/10 -> Made file lists via open-source
 * 5/13 -> Made main screen, pop-up, and creates file(in storage)
 * 5/16 ~ 17 -> Prepare for mid-term presentation
@@ -140,3 +140,4 @@ which can categorize the documents into the certain folder, which is easy to fin
 * 5/30 -> Change the feature of popup window(select book -> select photo) & finished add feature for file list
 * 6/2 -> Error detected(can't bring bitmap file from album & delete feature for file list-can't delete)
 * 6/3 -> Solved the error from file list(delete feature) & bitmap problem form popup window
+* 6/4 -> Made menu mode for file list & feature for making book with picture 
