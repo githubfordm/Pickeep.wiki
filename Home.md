@@ -141,3 +141,4 @@ which can categorize the documents into the certain folder, which is easy to fin
 * 6/2 -> Error detected(can't bring bitmap file from album & delete feature for file list-can't delete)
 * 6/3 -> Solved the error from file list(delete feature) & bitmap problem form popup window
 * 6/4 -> Made menu mode for file list & feature for making book with picture 
+* 6/5 -> Merged code & enhanced design
