@@ -142,3 +142,5 @@ which can categorize the documents into the certain folder, which is easy to fin
 * 6/3 -> Solved the error from file list(delete feature) & bitmap problem form popup window
 * 6/4 -> Made menu mode for file list & feature for making book with picture 
 * 6/5 -> Merged code & enhanced design
+* 6/6 -> Enhanced design & debugging
+* 6/7 -> Final debugging & registered play store
